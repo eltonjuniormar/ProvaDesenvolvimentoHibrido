@@ -22,7 +22,9 @@ Depois abra no navegador (tecla `w`), no emulador Android (tecla `a`) ou no Expo
 
 | Arquivo | O que estava errado | Como corrigi |
 |---|---|---|
-| | | |
+| App.js | Importava `ProdutoScreen`, arquivo que nao existe. O app nem abria. | Troquei o import para `DetalheScreen`. |
+| App.js | O `NavigationContainer` nao estava dentro do `FavoritosProvider`, entao os favoritos nao funcionavam e o app quebrava ao abrir. | Envolvi o `NavigationContainer` com `<FavoritosProvider>`. |
+| ListaScreen.js | Enviava `id` para a tela de detalhe, mas a tela de detalhe esperava `produtoId`. O detalhe ficava preso no carregando. | Passei a enviar `{ produtoId: item.id }`. |
 
 ## Questao 2 - Avaliacoes no Firebase
 
