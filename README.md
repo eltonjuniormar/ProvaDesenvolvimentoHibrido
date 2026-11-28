@@ -6,8 +6,8 @@ A equipe saiu e o app nao roda mais.
 
 ## Aluno
 
-- Nome:
-- Matricula:
+- Nome: Elton Martins Junior
+- Matricula: 1250113764
 
 ## Como rodar
 
